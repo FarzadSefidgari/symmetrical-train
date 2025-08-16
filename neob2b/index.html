@@ -1,0 +1,135 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>NeoB2B — Websites that win clients</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><img src="images/logo.svg" alt="Logo"/><strong>NeoB2B</strong></a>
+      <nav>
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#work" data-i18n="nav_work">Portfolio</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div id="langButtons" class="lang-switch">
+        <button data-lang="en" onclick="setLang('en')">EN</button>
+        <button data-lang="de" onclick="setLang('de')">DE</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="hero-inner">
+      <h1 data-i18n="hero_title">Websites that win clients.</h1>
+      <p class="lead" data-i18n="hero_sub">Modern design, SEO and security. Built fast, clean and mobile‑first.</p>
+      <div class="actions">
+        <a class="cta" href="#contact" data-i18n="hero_cta">Get a Free Quote</a>
+        <span class="tag">B2B • SMB • Local</span>
+      </div>
+    </div>
+  </main>
+
+  <section id="services" class="section container">
+    <h2 data-i18n="services_title">Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3 data-i18n="s1_title">Website Design</h3>
+        <p data-i18n="s1_desc">Fast, mobile‑friendly sites with a clean, modern look.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="s2_title">SEO & Security</h3>
+        <p data-i18n="s2_desc">On‑page SEO, speed tuning and best‑practice hardening.</p>
+      </div>
+      <div class="card">
+        <h3 data-i18n="s3_title">Social Management</h3>
+        <p data-i18n="s3_desc">Content scheduling and brand assets for your channels.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section container">
+    <h2 data-i18n="work_title">Recent Work</h2>
+    <div class="grid">
+      <div class="card">
+        <figure><img src="images/portfolio1.svg" alt="E‑Commerce Template"/></figure>
+        <h3 data-i18n="sample1">E‑commerce Template</h3>
+        <p class="muted">HTML • Tailwind • Stripe mock</p>
+        <div class="actions"><button class="icon-btn open-modal" data-target="m1">Preview</button></div>
+      </div>
+      <div class="card">
+        <figure><img src="images/portfolio2.svg" alt="Business Landing"/></figure>
+        <h3 data-i18n="sample2">Business Landing</h3>
+        <p class="muted">Next.js • React • SEO</p>
+        <div class="actions"><button class="icon-btn open-modal" data-target="m2">Preview</button></div>
+      </div>
+      <div class="card">
+        <figure><img src="images/portfolio3.svg" alt="Booking App"/></figure>
+        <h3 data-i18n="sample3">Booking App</h3>
+        <p class="muted">Node • API • Calendar</p>
+        <div class="actions"><button class="icon-btn open-modal" data-target="m3">Preview</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <h2 data-i18n="about_title">About</h2>
+    <div class="card">
+      <p data-i18n="about_p">
+        We build conversion‑focused websites for small businesses. Clear copy, fast load times and simple editing.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="section container">
+    <h2 data-i18n="contact_title">Contact</h2>
+    <p data-i18n="contact_p">Text‑only communication via WhatsApp or Email.</p>
+    <div class="contact-actions">
+      <a class="cta" href="https://wa.me/4917620311546" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
+      <a class="cta" href="mailto:put-your-email@later.com" data-i18n="email">Email</a>
+    </div>
+    <small class="muted">WhatsApp: +49 176 20311546</small>
+  </section>
+
+  <footer>
+    <div class="container">© 2025 NeoB2B • <span data-i18n="copyright">All rights reserved.</span></div>
+  </footer>
+
+  <!-- Modals -->
+  <div id="m1" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><strong>E‑Commerce Template</strong><button class="icon-btn">Close</button></div>
+      <div class="modal-body">
+        <img src="images/portfolio1.svg" alt="Preview 1"/>
+        <p>Responsive shop grid, product quick‑view and checkout mock.</p>
+      </div>
+    </div>
+  </div>
+  <div id="m2" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><strong>Business Landing</strong><button class="icon-btn">Close</button></div>
+      <div class="modal-body">
+        <img src="images/portfolio2.svg" alt="Preview 2"/>
+        <p>Hero, features, testimonials and contact capture.</p>
+      </div>
+    </div>
+  </div>
+  <div id="m3" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><strong>Booking App</strong><button class="icon-btn">Close</button></div>
+      <div class="modal-body">
+        <img src="images/portfolio3.svg" alt="Preview 3"/>
+        <p>Calendar UI with appointment flow (prototype).</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
